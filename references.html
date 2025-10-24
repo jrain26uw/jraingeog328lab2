@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Page Title</title>
+
+    <!-- Including the Font Awesome CSS library for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css"> <!-- Ensure your CSS file is linked -->
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <div class="topnav" id="myTopnav">
+        <!-- Links to different sections -->
+        <a href="index.html">Abstract</a>
+        <a href="section1.html">Background</a>
+        <a href="section2.html">Discography</a>
+        <a href="section3.html">Effect</a>
+        <a href="see_also.html">See Also</a>
+
+        <!-- Active link pointing to the references.html page -->
+        <a class="active" href="references.html">References</a>
+
+        <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links on smaller screens -->
+        <a href="javascript:void(0);" class="icon">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <!-- Page content -->
+    <div class="content">
+        <!-- Reference section -->
+        <h2>References</h2>
+        <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Nujabes" target="_blank">Wikipedia: Nujabes</a></li>
+            <li><a href="https://quintuskingjazzhop.wordpress.com/2020/05/11/tokyo-in-the-90s-how-one-young-man-went-by-the-name-of-nujabes-and-became-a-hitmaker/" target="_blank">Tokyo in the 90s: Nujabes</a></li>
+            <li><a href="https://insightmusic.co/the-life-and-legacy-of-nujabes/" target="_blank">The Life and Legacy of Nujabes</a></li>
+        </ul>
+    </div>
+    
+    <div class="container">
+        <b>If you have any feedback for this webpage fill in your information here:</b>
+        <form>
+      
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="firstname" placeholder="Your name..">
+      
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+      
+          <label for="country">Country</label>
+          <select id="country" name="country">
+            <option value="usa">USA</option>
+            <option value="other">Other</option>
+          </select>
+      
+          <label for="subject">Subject</label>
+          <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+      
+          <input type="submit" value="Submit">
+      
+        </form>
+      </div>
+    <!-- Including the main.js file for JavaScript functionality -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

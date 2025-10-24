@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Page Title</title>
+
+    <!-- Including the Font Awesome CSS library for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css"> <!-- Ensure your CSS file is linked -->
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <div class="topnav" id="myTopnav">
+        <!-- Links to different sections -->
+        <a href="index.html">Abstract</a>
+        <a href="section1.html">Background</a>
+
+        <!-- Active link pointing to the section2.html page -->
+        <a class="active" href="section2.html">Discography</a>
+
+        <a href="section3.html">Effect</a>
+        <a href="see_also.html">See Also</a>
+        <a href="references.html">References</a>
+
+        <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links on smaller screens -->
+        <a href="javascript:void(0);" class="icon">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <!-- Page content -->
+    <div class="content">
+        <!-- Section 2 content -->
+        <strong>Discography</strong> <br>
+        <br>
+       <b>2003 - Metaphorical Music</b>
+        - First release by <b>Nujabes</b> that broke the barrier between Japanese production and American rap, as 
+        Jun flew out rappers from America to record in his studio on his own dime, even before he had achieved any 
+        real success. His beats were unique enought that they had this pull even before his first album release.<br>
+        <br>
+        <b>2004 - Samurai Champloo</b>
+        - Arguably one of <b>Nujabes'</b> workest with the farthest reach, the soundtrack for popular anime 
+        *Samurai Champloo* is a masterpiece perfectly matching the vibes of the laid back action comedy.<br>
+        <br>
+        <b>2005 - Modal Soul</b>
+        - Probably my personal favorite release, Modal Soul was <b>Nujabes'</b> last album he put out while he was 
+        alive, and it hits on a lot of topics that plague us today in the 2020s. Smooth rap flows over varied 
+        beats characterise this ep.<br>
+        <br>
+        <b>2011 - Spiritual State</b>
+        - The first posthumous album that was released was incompelete following his passing, but those close to 
+        him banded together to finish it and release it to the public.<br>
+        <br>
+        <b>2015 - Luv(sic) Hexalogy</b>
+        - Another big posthumous release, this ep was a collaborative effort with rap artist <b>Shing02</b> who 
+        features on many tracks on the album.<br>
+        <br>
+    </div>
+
+    <!-- Slideshow container -->
+    <div class="slideshow-container">
+
+        <!-- Full-width images with number and caption text -->
+        <div class="mySlides fade">
+            <div class="numbertext">1 / 5</div>
+            <img src="img/MetaphoricalMusic.jpg" style="width:50%">
+            <div class="text">Metaphorical Music (2003)</div>
+        </div>
+        
+        <div class="mySlides fade">
+            <div class="numbertext">2 / 5</div>
+            <img src="img/SamuraiChamploo.jpeg" style="width:50%">
+            <div class="text">Samurai Champloo (2004)</div>
+        </div>
+        
+        <div class="mySlides fade">
+            <div class="numbertext">3 / 5</div>
+            <img src="img/ModalMusic.jpg" style="width:50%">
+            <div class="text">Modal Soul (2005)</div>
+        </div>
+        
+        <div class="mySlides fade">
+            <div class="numbertext">4 / 5</div>
+            <img src="img/SpiritualState.jpg" style="width:50%">
+            <div class="text">Spiritual State (2011)</div>
+        </div>
+        
+        <div class="mySlides fade">
+            <div class="numbertext">5 / 5</div>
+            <img src="img/Luv(sic)Hexalogy.jpg" style="width:50%">
+            <div class="text">Luv(sic) Hexalogy (2015)</div>
+        </div>
+        
+        <!-- Next and previous buttons -->
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+        <br>
+        
+        <!-- The dots/circles -->
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+        
+        <!-- Including the main.js file for JavaScript functionality -->
+        <script src="js/main.js"></script>
+
+</body>
+
+</html>
